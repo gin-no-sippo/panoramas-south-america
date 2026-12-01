@@ -6,6 +6,6 @@ Panoramic images organized by country, city, revision, and time of day.
 
 | City | Country | Collection |
 | --- | --- | --- |
-| Rio de Janeiro | Brazil | `sky/rio/v1/` (planned) |
+| Rio de Janeiro | Brazil | [Release 1](sky/rio/v1/CATALOG.md) |
 
-The collection uses lossless WebP tiles. `4k/` contains two tiles per panorama; `8k/` contains eight tiles per panorama. Times of day: dawn, morning, day, dusk, and night.
+Lossless WebP, dawn through night. The `4k-` prefix denotes two tiles per panorama; `8k-` denotes eight. Each tile is 2048 × 2048 pixels.
